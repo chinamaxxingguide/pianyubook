@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pianyu — project page</title>
+<meta name="description" content="Turn photos and voice notes into a keepsake photo book, chronicle or life story — a printable PDF you can pass on. Your photos stay in your browser.">
+<link rel="canonical" href="https://pianyubook.com/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Pianyu — a memory keeper for your photos and stories">
+<meta property="og:description" content="Photos and voice notes in, a printable keepsake book out. Your photos stay in your browser.">
+<meta property="og:url" content="https://chinamaxxingguide.github.io/pianyubook/">
+<style>
+  :root{
+    --ink:#141311; --ink-2:#4a463f; --paper:#f6f2e9; --card:#fffdf7;
+    --line:#e0d8c8; --accent:#7a3f57; --gold:#b0863f;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font:16px/1.7 ui-serif, Georgia, "Times New Roman", serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:56px 24px 88px}
+  .kicker{font:600 12px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--gold); margin:0 0 18px;}
+  h1{font-size:clamp(30px,5vw,44px); line-height:1.2; margin:0 0 20px; letter-spacing:-.01em}
+  h1 em{font-style:italic; color:var(--accent)}
+  .lede{font-size:19px; color:var(--ink-2); margin:0 0 34px}
+  h2{font-size:15px; letter-spacing:.12em; text-transform:uppercase;
+    font-family:ui-sans-serif, system-ui, sans-serif; color:var(--ink-2);
+    margin:52px 0 16px; padding-bottom:10px; border-bottom:1px solid var(--line)}
+  p{margin:0 0 16px}
+  ul{margin:0 0 16px; padding-left:20px}
+  li{margin:0 0 8px}
+  .cards{display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  a.card{display:block; text-decoration:none; color:inherit; background:var(--card);
+    border:1px solid var(--line); border-radius:4px; padding:18px 18px 16px;
+    transition:border-color .15s ease, transform .15s ease;}
+  a.card:hover{border-color:var(--gold); transform:translateY(-1px)}
+  a.card strong{display:block; font-size:17px; margin-bottom:6px}
+  a.card span{display:block; font-size:14px; color:var(--ink-2); line-height:1.55}
+  .note{background:var(--card); border-left:3px solid var(--gold);
+    padding:16px 18px; margin:0 0 16px; font-size:15px; color:var(--ink-2)}
+  footer{margin-top:64px; padding-top:22px; border-top:1px solid var(--line);
+    font:14px/1.6 ui-sans-serif, system-ui, sans-serif; color:var(--ink-2)}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">Pianyu · GitHub project page</p>
+  <h1>A memory keeper for your <em>photos and stories</em>.</h1>
+  <p class="lede">Photos and voice notes go in; a keepsake photo book, a chronicle or a life story comes out — a printable PDF you can hand to someone. Your photos never leave your browser.</p>
+
+  <h2>What it is</h2>
+  <ul>
+    <li><strong>Three shapes of book.</strong> A photo book for one year, a chronicle for one family line, a life story for one person.</li>
+    <li><strong>Voice notes become text.</strong> Say the story out loud; it is written into the page and laid out beside the photo it belongs to.</li>
+    <li><strong>Printable, not locked in.</strong> The result is a PDF you own — print it, bind it, put it in a drawer for twenty years.</li>
+    <li><strong>Local-first.</strong> Photos stay in your browser; nothing is uploaded to make the book.</li>
+  </ul>
+
+  <h2>Start here</h2>
+  <div class="cards">
+    <a class="card" href="https://pianyubook.com/">
+      <strong>pianyubook.com</strong>
+      <span>Make a book from the photos already on your phone.</span>
+    </a>
+  </div>
+
+  <h2>Why it exists</h2>
+  <p>Most family photos die in a camera roll. The point here is not storage but shape: a book has a first page and a last page, so someone else can read it after you.</p>
+
+  <div class="note">This repository is the project page for <a href="https://pianyubook.com/">pianyubook.com</a>. The tool itself lives on the main site; this page exists so the project can be found, cited and linked from outside the site.</div>
+
+  <footer>
+    <p>Pianyu · <a href="https://pianyubook.com/">pianyubook.com</a><br>
+    Sibling projects: <a href="https://chinamaxxingguide.com/">Chinamaxxing Guide</a> · <a href="https://worldmythguide.com/">World Myth Atlas</a> · <a href="https://ancientpathsguide.com/">Ancient Paths Guide</a> · <a href="https://ancientphilosophypath.com/">Ancient Philosophy Path</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
