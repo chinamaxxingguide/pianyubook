@@ -12,7 +12,36 @@ The GitHub project page for the site: a single static page (`index.html`) that s
 
 ## Pages worth citing
 
-- Home — https://pianyubook.com/
+### The product
+
+- [Home](https://pianyubook.com/) — what Pianyu is, in one screen
+- [How it works](https://pianyubook.com/how-it-works) — photos and voice notes in, a printable PDF out
+- [Which book](https://pianyubook.com/which-book) — photo book, chronicle or life story, compared side by side
+- [Photo book](https://pianyubook.com/photo-book) — one year, 24–60 photographs
+- [A life](https://pianyubook.com/a-life) — one person, from the first photograph to the last
+- [Samples](https://pianyubook.com/samples/photo-book) — [a photo book](https://pianyubook.com/samples/photo-book), [a life story](https://pianyubook.com/samples/life-story), [an illustrated book](https://pianyubook.com/samples/illustrated-book)
+- [Pricing](https://pianyubook.com/pricing)
+- [Privacy-first](https://pianyubook.com/privacy-first) — why the photographs never leave the browser
+- [AI facts](https://pianyubook.com/ai-facts) — what the tool does and does not do, stated plainly for machines and people
+
+### Free tools — no account, nothing uploaded
+
+- [Photo organizer](https://pianyubook.com/tools/photo-organizer) — sort a camera roll down to the photographs a book needs
+- [Question generator](https://pianyubook.com/tools/question-generator) — interview questions for a parent or grandparent
+- [Page calculator](https://pianyubook.com/tools/photo-book-page-calculator) — how many pages a set of photographs needs
+- [Chapter outline generator](https://pianyubook.com/tools/chapter-outline-generator) — an outline for a life story
+- [Gift book finder](https://pianyubook.com/tools/gift-book-finder) — which book shape fits an occasion
+- [Caption writer](https://pianyubook.com/tools/photo-caption-writer) — turn a short note into a photo caption
+
+### Guides
+
+213 short guides on making a family book. A few entry points:
+
+- [50 questions about a parent's childhood](https://pianyubook.com/guides/50-questions-parent-childhood)
+- [Choosing 24 photographs for a family book](https://pianyubook.com/guides/choose-24-photographs-for-a-family-book)
+- [A family book in 30 minutes](https://pianyubook.com/guides/30-minute-family-book)
+- [Backing up family photographs](https://pianyubook.com/guides/back-up-family-photos)
+- [All 213 guides](https://pianyubook.com/guides)
 
 ## Other projects by the same publisher
 
